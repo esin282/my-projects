@@ -1,2 +1,2 @@
 # my-projects
-As a first-year computer engineering student, I'm sharing my small projects.
+As a second-year computer engineering student, I'm sharing my small projects.
